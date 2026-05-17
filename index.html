@@ -18,229 +18,330 @@
       <div class="scanlines" aria-hidden="true"></div>
       <div class="pixel-noise" aria-hidden="true"></div>
 
-      <header class="topbar hud-frame">
+      <header class="topbar">
         <a class="brand" href="#hero" aria-label="回到首页">
-          <span class="brand-mark">☁</span>
-          <span>棉花</span>
+          <span class="brand-mark" aria-hidden="true">☁</span>
+          <span>MIANHUA</span>
         </a>
         <nav class="nav" aria-label="主导航">
-          <a href="#about">简介</a>
-          <a href="#experience">经历</a>
+          <a href="#hero">首页</a>
+          <a href="#projects">作品</a>
+          <a href="#about">关于我</a>
           <a href="#skills">技能</a>
-          <a href="#projects">作品集</a>
-          <a href="#contact">联系</a>
+          <a href="#experience">博客</a>
+          <a href="#contact">联系我</a>
         </nav>
+        <div class="top-actions" aria-label="外部入口">
+          <a href="https://github.com/mianhua" aria-label="GitHub">⌘</a>
+          <a href="#" aria-label="社交媒体">◆</a>
+          <a href="#" aria-label="内容日历">▣</a>
+          <a class="play-link" href="#projects">LET'S PLAY 🎮</a>
+        </div>
       </header>
 
       <main>
         <section class="hero section" id="hero">
+          <div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-floor" aria-hidden="true"></div>
           <div class="hero-copy">
             <div class="mini-dots" aria-hidden="true"></div>
-            <p class="eyebrow">PLAYER PROFILE / MIANHUA</p>
-            <h1>棉花</h1>
+            <p class="eyebrow">HI, I'M MIANHUA</p>
+            <h1><span>你好</span><span>我是棉花</span></h1>
             <p class="subtitle">AI 产品与内容创作者</p>
             <p class="intro">
-              我喜欢把想法变成有用的产品，把灵感变成有趣的内容，把复杂的技术变成容易理解的案例，专注 AI 与数字内容创作，持续探索、创造与分享价值。
+              我正在用 AI 做产品、写内容、搭建个人创作系统，也记录普通人如何从想法走向作品。
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#projects"><span>▷</span> 查看作品</a>
-              <a class="button ghost" href="#contact"><span>✉</span> 联系我</a>
+              <a class="button primary" href="#skills"><span>◎</span>AI 工具应用</a>
+              <a class="button ghost" href="#projects"><span>&lt;/&gt;</span>小程序开发</a>
+              <a class="button ghost" href="#projects"><span>✎</span>内容创作</a>
+              <a class="button ghost" href="#projects"><span>↗</span>个人成长产品</a>
             </div>
             <div class="player-meta" aria-label="玩家信息">
               <span>PLAYER: MIANHUA</span>
-              <span>LV.99</span>
+              <span>LV.24</span>
               <span>EXP</span>
               <i aria-hidden="true"></i>
             </div>
           </div>
 
-          <aside class="player-card hud-frame" aria-label="棉花角色面板">
-            <div class="card-labels">
-              <span>PLAYER</span>
-              <span>MIANHUA</span>
+          <div class="hero-stage" aria-label="棉花角色状态">
+            <div class="hero-character">
+              <img class="avatar-image" src="/assets/images/hero-avatar-v3.png" alt="棉花像素创作者形象" />
             </div>
-            <div class="avatar-frame">
-              <img class="avatar-image" src="/assets/images/avatar.png" alt="棉花像素创作者形象" />
-            </div>
-            <div class="stats-panel">
-              <h2>STATS</h2>
-              <div><span>CREATIVITY</span><b style="--level: 92%"></b></div>
-              <div><span>LOGIC</span><b style="--level: 86%"></b></div>
-              <div><span>DESIGN</span><b style="--level: 82%"></b></div>
-              <div><span>AI POWER</span><b style="--level: 90%"></b></div>
-            </div>
-          </aside>
+            <aside class="hero-status hud-frame">
+              <div class="status-controls" aria-hidden="true"><span>↩</span><span>×</span></div>
+              <h2>PLAYER STATUS</h2>
+              <dl>
+                <div>
+                  <dt><span>✧</span>LEVEL</dt>
+                  <dd>24</dd>
+                </div>
+                <div>
+                  <dt><span>◇</span>EXP</dt>
+                  <dd><strong>3680 / 5200</strong><i style="--level: 72%"></i></dd>
+                </div>
+                <div>
+                  <dt><span>ϟ</span>ENERGY</dt>
+                  <dd>♥ ♥ ♥ ♥</dd>
+                </div>
+                <div>
+                  <dt><span>☷</span>ROLE</dt>
+                  <dd>Creator</dd>
+                </div>
+                <div>
+                  <dt><span>⌖</span>LOCATION</dt>
+                  <dd>1000T Universe</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+          <div class="scroll-cue" aria-hidden="true">⌄</div>
         </section>
 
         <section class="section about-section" id="about">
-          <div class="section-title">
-            <span></span>
-            <h2>个人简介</h2>
-            <span></span>
+          <div class="section-heading">
+            <span>01. PROFILE</span>
+            <h2>玩家档案</h2>
           </div>
-          <div class="about-panel hud-frame">
-            <div class="about-icon" aria-hidden="true">☁</div>
-            <div>
-              <p>
-                大家好，我是棉花，一名 AI 产品与内容创作者。拥有产品思维与内容创作能力，擅长用 AI 工具提升效率，产出优质内容与产品方案。
-              </p>
-              <p>
-                我关注用户需求与体验，热爱探索新工具与新玩法，致力于持续创造有价值的作品，与你一起成长。
-              </p>
+          <div class="profile-panel hud-frame">
+            <span class="profile-hud-status" aria-hidden="true"></span>
+            <span class="profile-hud-side" aria-hidden="true"></span>
+            <span class="profile-hud-bottom" aria-hidden="true"></span>
+            <figure class="profile-avatar-card">
+              <span class="profile-avatar-label">PLAYER_01</span>
+              <img src="/assets/images/profile-avatar-card.png" alt="棉花玩家档案头像" />
+              <figcaption>
+                <strong>LV.24</strong>
+                <span>♥ ♥ ♥</span>
+                <i aria-hidden="true"></i>
+              </figcaption>
+            </figure>
+            <div class="profile-copy">
+              <p class="panel-kicker">PLAYER PROFILE</p>
+              <h3>热爱创造，持续探索 AI 的边界</h3>
+              <p>用户产品和内容记录成长，相信长期投入时间，会让复利发生。</p>
+              <div class="profile-stats" aria-label="个人档案摘要">
+                <div>
+                  <span>身份</span>
+                  <strong>AI 产品与内容创作者</strong>
+                </div>
+                <div>
+                  <span>兴趣</span>
+                  <strong>AI / 产品 / 内容 / 游戏</strong>
+                </div>
+                <div>
+                  <span>目标</span>
+                  <strong>做有价值的产品，影响更多人</strong>
+                </div>
+              </div>
             </div>
-            <div class="about-badge" aria-hidden="true">◈</div>
           </div>
         </section>
 
-        <section class="section" id="experience">
-          <div class="section-title">
-            <span></span>
-            <h2>工作经历</h2>
-            <span></span>
+        <section class="section projects-section" id="projects">
+          <div class="section-heading">
+            <span>02. PROJECTS</span>
+            <h2>作品集</h2>
           </div>
-          <div class="timeline-grid">
-            <article class="hud-panel experience-card cyan-card">
-              <span class="card-index">01</span>
-              <h3>✩ 内容创作与 AI 实践</h3>
-              <ul>
-                <li>持续产出图文、视频与课程等内容。</li>
-                <li>深度使用各类 AI 工具提升创作效率。</li>
-                <li>打造个人品牌并积累稳定受众。</li>
-                <li>擅长内容策划、选题与数据优化。</li>
-              </ul>
+
+          <article class="featured-project hud-frame">
+            <span class="project-hud-status" aria-hidden="true"></span>
+            <span class="project-hud-bottom" aria-hidden="true"></span>
+            <figure class="featured-media project-showcase">
+              <div class="phone-frame phone-home">
+                <img src="/assets/images/project-1000t-home.jpg" alt="1000T 小程序首页截图" />
+              </div>
+              <div class="phone-frame phone-detail">
+                <img src="/assets/images/project-1000t-detail.jpg" alt="1000T 小程序详情页截图" />
+              </div>
+            </figure>
+            <div class="featured-copy">
+              <p class="panel-kicker">FEATURED PROJECT</p>
+              <h3>1000T 小程序 <span>主推项目</span></h3>
+              <p>
+                记录长期投入时间，看见成长进度。它把“坚持”从模糊感受变成可查看、可复盘、可被鼓励的个人成长系统。
+              </p>
+              <div class="feature-points">
+                <span><i aria-hidden="true">↗</i>长期投入统计</span>
+                <span><i aria-hidden="true">⌁</i>成长反馈机制</span>
+                <span><i aria-hidden="true">◎</i>阶段勋章系统</span>
+                <span><i aria-hidden="true">◔</i>项目进度可视化</span>
+              </div>
+              <div class="featured-actions">
+                <a class="button primary" href="#contact">查看项目详情</a>
+                <a class="button ghost" href="#contact">体验小程序</a>
+              </div>
+            </div>
+            <aside class="growth-card" aria-label="1000T 成长反馈卡">
+              <div class="growth-card-head">
+                <h4>成长反馈卡</h4>
+                <span aria-hidden="true"></span>
+              </div>
+              <div class="growth-ring" aria-label="已达成 2%">
+                <strong>2%</strong>
+                <small>已达成</small>
+              </div>
+              <p class="growth-remain">距离 1000 小时还差 <strong>982.5</strong> 小时</p>
+              <div class="growth-progress" aria-hidden="true"><i></i></div>
+              <div class="growth-scale"><span>0</span><span>1000</span></div>
+              <p class="growth-quote">很多人会停在这里，你没有。</p>
+              <div class="growth-prediction">
+                <span aria-hidden="true">◉</span>
+                <p>按近30天平均投入 <strong>0.42h/天</strong>，预计可在 <strong>2032 年</strong> 完成目标</p>
+              </div>
+            </aside>
+          </article>
+
+          <div class="subsection-heading">
+            <span>03. SELECTED WORKS</span>
+            <h3>精选作品</h3>
+          </div>
+          <div class="selected-works">
+            <article class="work-card">
+              <figure class="work-icon project-media">
+                <img src="/assets/images/project-ai-cover.png" alt="AI 内容创作封面" />
+              </figure>
+              <div class="work-body">
+                <h4><span class="work-title-icon" aria-hidden="true">✣</span>AI 内容创作</h4>
+                <p>用 AI 提升内容生产效率，沉淀工具使用方法和创作经验。</p>
+                <div class="work-card-footer">
+                  <span class="work-tag">CONTENT LAB</span>
+                  <a class="work-detail-link" href="#contact">查看详情 <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
             </article>
-            <article class="hud-panel experience-card magenta-card">
-              <span class="card-index">02</span>
-              <h3>🛒 电商运营经验</h3>
-              <ul>
-                <li>负责店铺日常运营与活动策划。</li>
-                <li>优化商品结构与页面提升转化。</li>
-                <li>能基于数据判断问题和机会。</li>
-                <li>熟悉运营节奏，提升业绩增长。</li>
-              </ul>
+            <article class="work-card">
+              <figure class="work-icon project-media">
+                <img src="/assets/images/project-video-poster.png" alt="短视频与视觉项目封面" />
+              </figure>
+              <div class="work-body">
+                <h4><span class="work-title-icon" aria-hidden="true">▤</span>短视频与视觉项目</h4>
+                <p>覆盖策划、剪辑和视觉包装，让内容表达更稳定、更有识别度。</p>
+                <div class="work-card-footer">
+                  <span class="work-tag">VIDEO & VISUAL</span>
+                  <a class="work-detail-link" href="#contact">查看详情 <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
             </article>
-            <article class="hud-panel experience-card pink-card">
-              <span class="card-index">03</span>
-              <h3>▣ 视频与视觉制作经验</h3>
-              <ul>
-                <li>短视频策划、拍摄与剪辑。</li>
-                <li>视觉设计与品牌物料制作。</li>
-                <li>动态与包装提升内容质感。</li>
-                <li>多平台内容分发与整合。</li>
-              </ul>
+            <article class="work-card">
+              <figure class="work-icon project-media">
+                <img src="/assets/images/project-knowledge-cover.png" alt="个人知识库系统封面" />
+              </figure>
+              <div class="work-body">
+                <h4><span class="work-title-icon" aria-hidden="true">▱</span>个人知识库系统</h4>
+                <p>用 Notion 沉淀输入、项目和复盘，支撑长期学习与创作。</p>
+                <div class="work-card-footer">
+                  <span class="work-tag">KNOWLEDGE BASE</span>
+                  <a class="work-detail-link" href="#contact">查看详情 <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
             </article>
           </div>
         </section>
 
         <section class="section" id="skills">
-          <div class="section-title">
-            <span></span>
-            <h2>技能专长</h2>
-            <span></span>
+          <div class="section-heading">
+            <span>04. SKILLS DASHBOARD</span>
+            <h2>能力仪表盘</h2>
           </div>
-          <div class="skills-grid">
-            <article class="hud-panel skill-card cyan-card">
-              <h3>⬡ 产品与用户理解</h3>
-              <div class="skill-list">
-                <span>需求分析</span><span>竞品分析</span><span>产品规划</span><span>原型设计</span><span>用户调研</span><span>数据分析</span>
+          <div class="skills-dashboard hud-frame">
+            <div class="skill-meters">
+              <div style="--level: 86%">
+                <span>产品理解</span>
+                <b></b>
+                <strong>86%</strong>
               </div>
-            </article>
-            <article class="hud-panel skill-card blue-card">
-              <h3>✎ 内容创作</h3>
-              <div class="skill-list">
-                <span>选题策划</span><span>图文写作</span><span>脚本创作</span><span>视频剪辑</span><span>内容运营</span><span>数据优化</span>
+              <div style="--level: 90%">
+                <span>内容创作</span>
+                <b></b>
+                <strong>90%</strong>
               </div>
-            </article>
-            <article class="hud-panel skill-card violet-card">
-              <h3>☷ AI 工具应用</h3>
-              <div class="skill-list">
-                <span>ChatGPT</span><span>Midjourney</span><span>Notion AI</span><span>Claude</span><span>Copilot</span><span>更多工具</span>
+              <div style="--level: 88%">
+                <span>AI 工具应用</span>
+                <b></b>
+                <strong>88%</strong>
               </div>
-            </article>
-            <article class="hud-panel skill-card cyan-card">
-              <h3>▱ 视觉与视频</h3>
-              <div class="skill-list">
-                <span>视觉设计</span><span>UI/UX</span><span>AE 动效</span><span>PR 剪辑</span><span>C4D 建模</span><span>包装设计</span>
+              <div style="--level: 78%">
+                <span>视觉表达</span>
+                <b></b>
+                <strong>78%</strong>
               </div>
-            </article>
+              <div style="--level: 82%">
+                <span>项目执行</span>
+                <b></b>
+                <strong>82%</strong>
+              </div>
+            </div>
+            <div class="tool-stack">
+              <h3>工具与技术栈</h3>
+              <p>围绕产品、内容和小程序原型，把工具当作工作流的一部分，而不是标签堆。</p>
+              <div>
+                <span>ChatGPT</span>
+                <span>Claude</span>
+                <span>Midjourney</span>
+                <span>Notion</span>
+                <span>Figma</span>
+                <span>剪映</span>
+                <span>PS</span>
+                <span>PR</span>
+                <span>微信小程序</span>
+                <span>JavaScript</span>
+                <span>HTML/CSS</span>
+              </div>
+            </div>
           </div>
         </section>
 
-        <section class="section" id="projects">
-          <div class="section-title">
-            <span></span>
-            <h2>项目作品集</h2>
-            <span></span>
+        <section class="section" id="experience">
+          <div class="section-heading">
+            <span>05. EXPERIENCE</span>
+            <h2>经历补给线</h2>
           </div>
-          <div class="projects-grid">
-            <article class="hud-panel project-card cyan-card">
-              <span class="project-rank">1P</span>
-              <figure class="project-media">
-                <img src="/assets/images/project-1000t-cover.png" alt="1000T 小程序封面" />
-              </figure>
-              <h3>★ 1000T 小程序</h3>
-              <p>一款数据工具类小程序，帮助用户高效查询与管理数据，界面简洁，体验流畅。</p>
-              <a class="detail-button" href="#contact">查看详情 ▸</a>
+          <div class="experience-line">
+            <article>
+              <span>2023 - 至今</span>
+              <h3>内容创作与 AI 实践</h3>
+              <p>持续探索 AI 工具和内容生产流程，输出教程、案例和个人品牌内容。</p>
             </article>
-
-            <article class="hud-panel project-card magenta-card">
-              <span class="project-rank">2P</span>
-              <figure class="project-media">
-                <img src="/assets/images/project-ai-cover.png" alt="AI 内容创作封面" />
-              </figure>
-              <h3>⚡ AI 内容创作</h3>
-              <p>基于 AI 工具链，持续产出图文、视频与课程等内容，打造个人 IP 并实现内容变现。</p>
-              <a class="detail-button" href="#contact">查看详情 ▸</a>
+            <article>
+              <span>2020 - 2023</span>
+              <h3>电商运营经验</h3>
+              <p>参与店铺运营、活动策划和数据复盘，理解用户转化与增长节奏。</p>
             </article>
-
-            <article class="hud-panel project-card violet-card">
-              <span class="project-rank">3P</span>
-              <figure class="project-media">
-                <img src="/assets/images/project-video-poster.png" alt="短视频与视觉项目封面" />
-              </figure>
-              <h3>▦ 短视频与视觉项目</h3>
-              <p>覆盖短视频策划、拍摄、剪辑与包装，提供高质量视觉内容与品牌物料。</p>
-              <a class="detail-button" href="#contact">查看详情 ▸</a>
-            </article>
-
-            <article class="hud-panel project-card cyan-card">
-              <span class="project-rank">4P</span>
-              <figure class="project-media">
-                <img src="/assets/images/project-knowledge-cover.png" alt="个人知识库系统封面" />
-              </figure>
-              <h3>▰ 个人知识库系统</h3>
-              <p>基于 Notion 构建的个人知识库，沉淀与管理知识，提升学习与创作效率。</p>
-              <a class="detail-button" href="#contact">查看详情 ▸</a>
+            <article>
+              <span>2018 - 2020</span>
+              <h3>视频与视觉制作经验</h3>
+              <p>积累短视频、剪辑和视觉包装经验，服务多个内容与项目场景。</p>
             </article>
           </div>
         </section>
 
         <section class="section contact-section" id="contact">
-          <div class="contact-grid">
-            <a class="hud-panel contact-card blue-card" href="mailto:mianhua@example.com">
-              <span class="contact-icon">✉</span>
-              <strong>Email</strong>
-              <small>mianhua@example.com</small>
-              <em>SEND ▸</em>
-            </a>
-            <a class="hud-panel contact-card magenta-card" href="#">
-              <span class="contact-icon">✎</span>
-              <strong>小红书</strong>
-              <small>@ 棉花的内容日记</small>
-              <em>VISIT ▸</em>
-            </a>
-            <a class="hud-panel contact-card blue-card" href="https://github.com/mianhua">
-              <span class="contact-icon">⌘</span>
-              <strong>GitHub</strong>
-              <small>github.com/mianhua</small>
-              <em>OPEN ▸</em>
-            </a>
-            <a class="hud-panel contact-card cyan-card" href="#">
-              <span class="contact-icon">▶</span>
-              <strong>微信视频号</strong>
-              <small>@ 棉花的创作实验室</small>
-              <em>WATCH ▸</em>
-            </a>
+          <div class="contact-cta hud-frame">
+            <div class="contact-token" aria-hidden="true">✉</div>
+            <div class="contact-copy">
+              <p class="panel-kicker">06. CONTACT</p>
+              <h2>如果你也在探索 AI、内容创作或个人产品，欢迎和我交流。</h2>
+            </div>
+            <div class="contact-links">
+              <a href="mailto:mianhua@example.com">
+                <strong>Email</strong>
+                <small>mianhua@example.com</small>
+              </a>
+              <a href="https://github.com/mianhua">
+                <strong>GitHub</strong>
+                <small>@mianhua</small>
+              </a>
+              <a href="#">
+                <strong>小红书</strong>
+                <small>棉花的内容日记</small>
+              </a>
+              <a href="#">
+                <strong>视频号</strong>
+                <small>棉花的创作实验室</small>
+              </a>
+            </div>
           </div>
         </section>
       </main>

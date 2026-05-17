@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100" fill="none">
+  <defs>
+    <filter id="glow-pink" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-cyan" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="panel" x1="20" y1="18" x2="80" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32164f"/>
+      <stop offset="1" stop-color="#0a1738"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(0 0)">
+    <path d="M50 12 82 30v40L50 88 18 70V30L50 12Z" fill="url(#panel)" stroke="#ff62ec" stroke-width="2" filter="url(#glow-pink)"/>
+    <circle cx="50" cy="40" r="10" stroke="#ffe8ff" stroke-width="4"/>
+    <path d="M30 70c4-12 13-18 20-18s16 6 20 18" stroke="#ffe8ff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M19 70 10 76M81 30l9-6" stroke="#ff62ec" stroke-width="2" opacity=".7"/>
+  </g>
+
+  <g transform="translate(100 0)">
+    <path d="M50 12 82 30v40L50 88 18 70V30L50 12Z" fill="url(#panel)" stroke="#ff62ec" stroke-width="2" filter="url(#glow-pink)"/>
+    <path d="M32 54h36" stroke="#ffe8ff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M38 40h24" stroke="#ffe8ff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M38 68h24" stroke="#ffe8ff" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="30" cy="40" r="2.5" fill="#ffe8ff"/>
+    <circle cx="70" cy="68" r="2.5" fill="#ffe8ff"/>
+  </g>
+
+  <g transform="translate(200 0)">
+    <path d="M50 12 82 30v40L50 88 18 70V30L50 12Z" fill="url(#panel)" stroke="#00eaff" stroke-width="2" filter="url(#glow-cyan)"/>
+    <circle cx="50" cy="50" r="23" stroke="#00eaff" stroke-width="4"/>
+    <circle cx="50" cy="50" r="10" stroke="#00eaff" stroke-width="4"/>
+    <path d="M50 50 67 32" stroke="#00eaff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M64 22v14h14" stroke="#00eaff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="50" cy="50" r="3" fill="#fff"/>
+  </g>
+</svg>
