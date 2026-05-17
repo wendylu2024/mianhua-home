@@ -4370,8 +4370,8 @@ h1 span:last-child {
 
 .projects-section .subsection-heading {
   min-height: 82px;
-  margin-top: 48px;
-  margin-bottom: 24px;
+  margin-top: 80px;
+  margin-bottom: 34px;
 }
 
 .projects-section .subsection-heading h3 {
@@ -4529,5 +4529,569 @@ h1 span:last-child {
   .projects-section > .section-heading h2,
   .about-section .section-heading h2 {
     font-size: clamp(1.55rem, 8.5vw, 2.05rem);
+  }
+}
+
+/* Compact section title tabs, matching the reference HUD style. */
+.section-heading,
+.projects-section > .section-heading,
+.projects-section .subsection-heading,
+.subsection-heading,
+.about-section .section-heading {
+  position: relative;
+  display: inline-grid;
+  width: auto;
+  max-width: 100%;
+  min-height: 46px;
+  grid-template-columns: 30px auto auto;
+  align-items: center;
+  justify-content: start;
+  gap: 14px;
+  margin: 0 0 22px;
+  padding: 6px 28px 6px 11px;
+  border: 2px solid rgba(255, 82, 231, 0.92);
+  background:
+    linear-gradient(90deg, rgba(255, 57, 223, 0.18), transparent 24px),
+    linear-gradient(135deg, rgba(10, 6, 42, 0.96), rgba(8, 5, 31, 0.82));
+  box-shadow:
+    0 0 0 1px rgba(0, 234, 255, 0.32),
+    0 0 20px rgba(255, 57, 223, 0.32),
+    inset 0 0 20px rgba(0, 234, 255, 0.1);
+  clip-path: polygon(18px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 18px);
+}
+
+.section-heading::before,
+.projects-section > .section-heading::before,
+.projects-section .subsection-heading::before,
+.subsection-heading::before,
+.about-section .section-heading::before {
+  position: relative;
+  inset: auto;
+  display: block;
+  width: 30px;
+  height: 30px;
+  content: "";
+  border: 1px solid rgba(0, 234, 255, 0.72);
+  background:
+    linear-gradient(135deg, transparent 0 42%, var(--mh-magenta) 43% 58%, transparent 59%) 7px 7px / 14px 14px no-repeat,
+    radial-gradient(circle at 50% 52%, rgba(255, 57, 223, 0.28), transparent 58%),
+    rgba(7, 5, 30, 0.94);
+  box-shadow:
+    0 0 12px rgba(255, 57, 223, 0.58),
+    inset 0 0 12px rgba(0, 234, 255, 0.18);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  opacity: 1;
+}
+
+.section-heading::after,
+.projects-section > .section-heading::after,
+.projects-section .subsection-heading::after,
+.subsection-heading::after,
+.about-section .section-heading::after {
+  position: absolute;
+  right: 14px;
+  bottom: -2px;
+  left: 46px;
+  width: auto;
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, var(--mh-cyan), var(--mh-magenta), transparent);
+  box-shadow: 0 0 12px rgba(0, 234, 255, 0.78);
+  opacity: 1;
+}
+
+.section-heading h2,
+.projects-section > .section-heading h2,
+.projects-section .subsection-heading h3,
+.subsection-heading h3,
+.about-section .section-heading h2 {
+  order: 2;
+  grid-column: 2;
+  grid-row: 1;
+  width: auto;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  color: #ffffff;
+  font-size: clamp(1rem, 1.28vw, 1.18rem);
+  font-weight: 1000;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow:
+    0 0 8px rgba(255, 255, 255, 0.22),
+    1px 0 0 rgba(0, 234, 255, 0.18);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  clip-path: none;
+  overflow: visible;
+}
+
+.section-heading span,
+.projects-section > .section-heading span,
+.projects-section .subsection-heading span,
+.subsection-heading span,
+.about-section .section-heading span {
+  position: relative;
+  order: 3;
+  grid-column: 3;
+  grid-row: 1;
+  display: inline-block;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  align-self: center;
+  margin-left: 0;
+  padding: 2px 0 0 10px;
+  color: var(--mh-magenta);
+  font-size: clamp(0.58rem, 0.68vw, 0.66rem);
+  font-weight: 1000;
+  line-height: 1;
+  white-space: nowrap;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  text-shadow: 0 0 7px rgba(255, 57, 223, 0.54);
+  clip-path: none;
+  opacity: 1;
+}
+
+.section-heading span::before,
+.section-heading span::after,
+.projects-section > .section-heading span::before,
+.projects-section > .section-heading span::after,
+.projects-section .subsection-heading span::before,
+.projects-section .subsection-heading span::after,
+.subsection-heading span::before,
+.subsection-heading span::after,
+.about-section .section-heading span::before,
+.about-section .section-heading span::after,
+.projects-section .subsection-heading h3::before {
+  display: none;
+  content: none;
+}
+
+.section-heading:hover,
+.projects-section .subsection-heading:hover {
+  border-color: rgba(0, 234, 255, 0.9);
+  box-shadow:
+    0 0 0 1px rgba(255, 57, 223, 0.38),
+    0 0 24px rgba(0, 234, 255, 0.24),
+    0 0 28px rgba(255, 57, 223, 0.2),
+    inset 0 0 22px rgba(255, 57, 223, 0.12);
+}
+
+.contact-section .section-heading {
+  margin-bottom: 20px;
+}
+
+.projects-section .subsection-heading {
+  margin-top: 80px;
+  margin-bottom: 34px;
+}
+
+@media (max-width: 720px) {
+  .section-heading,
+  .projects-section > .section-heading,
+  .projects-section .subsection-heading,
+  .subsection-heading,
+  .about-section .section-heading {
+    display: grid;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 52px;
+    grid-template-columns: 30px minmax(0, auto);
+    gap: 8px 10px;
+    padding: 8px 14px 8px 9px;
+  }
+
+  .section-heading h2,
+  .projects-section > .section-heading h2,
+  .projects-section .subsection-heading h3,
+  .subsection-heading h3,
+  .about-section .section-heading h2 {
+    order: 2;
+    font-size: clamp(1rem, 4.8vw, 1.24rem);
+    white-space: normal;
+  }
+
+  .section-heading span,
+  .projects-section > .section-heading span,
+  .projects-section .subsection-heading span,
+  .subsection-heading span,
+  .about-section .section-heading span {
+    grid-column: 2;
+    order: 3;
+    margin-left: 0;
+    padding-left: 0;
+    font-size: 0.62rem;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 430px) {
+  .section-heading,
+  .projects-section > .section-heading,
+  .projects-section .subsection-heading,
+  .subsection-heading,
+  .about-section .section-heading {
+    width: 100%;
+  }
+}
+
+/* Contact bar, final HUD strip layout. */
+.contact-section {
+  padding-bottom: clamp(36px, 5vw, 64px);
+}
+
+.contact-cta.hud-frame {
+  display: grid;
+  min-height: 188px;
+  grid-template-columns: 86px minmax(260px, 0.9fr) minmax(520px, 1.65fr) 142px;
+  align-items: center;
+  gap: clamp(18px, 2.2vw, 32px);
+  padding: clamp(26px, 3.2vw, 38px);
+  border-color: rgba(0, 234, 255, 0.72);
+  background:
+    linear-gradient(90deg, rgba(0, 234, 255, 0.1), transparent 14%, transparent 82%, rgba(255, 57, 223, 0.1)),
+    linear-gradient(135deg, rgba(7, 5, 30, 0.94), rgba(11, 8, 44, 0.82));
+  box-shadow:
+    0 0 0 1px rgba(255, 57, 223, 0.26),
+    0 0 24px rgba(0, 234, 255, 0.2),
+    inset 0 0 34px rgba(0, 234, 255, 0.1);
+  clip-path: polygon(18px 0, calc(100% - 18px) 0, 100% 18px, 100% calc(100% - 18px), calc(100% - 18px) 100%, 18px 100%, 0 calc(100% - 18px), 0 18px);
+}
+
+.contact-cta.hud-frame::before {
+  display: none;
+}
+
+.contact-token {
+  position: relative;
+  width: 82px;
+  height: 82px;
+  aspect-ratio: auto;
+  border: 1px solid rgba(0, 234, 255, 0.68);
+  background:
+    radial-gradient(circle at 50% 48%, rgba(0, 234, 255, 0.12), transparent 58%),
+    rgba(0, 234, 255, 0.055);
+  box-shadow:
+    0 0 18px rgba(0, 234, 255, 0.24),
+    inset 0 0 18px rgba(0, 234, 255, 0.14);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.contact-token::before {
+  position: absolute;
+  inset: 25px 18px;
+  content: "";
+  border: 4px solid var(--mh-cyan);
+  border-top-width: 3px;
+  box-shadow: 0 0 12px rgba(0, 234, 255, 0.9);
+}
+
+.contact-token::after {
+  position: absolute;
+  left: 22px;
+  top: 28px;
+  width: 38px;
+  height: 25px;
+  content: "";
+  background:
+    linear-gradient(35deg, transparent 0 47%, var(--mh-cyan) 48% 56%, transparent 57%) left top / 50% 100% no-repeat,
+    linear-gradient(145deg, transparent 0 47%, var(--mh-cyan) 48% 56%, transparent 57%) right top / 50% 100% no-repeat;
+  filter: drop-shadow(0 0 8px rgba(0, 234, 255, 0.75));
+}
+
+.contact-copy {
+  min-width: 0;
+}
+
+.contact-copy .panel-kicker {
+  display: none;
+}
+
+.contact-copy h2 {
+  max-width: 20em;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.18rem, 1.55vw, 1.55rem);
+  font-weight: 1000;
+  line-height: 1.55;
+  text-shadow:
+    2px 0 0 rgba(255, 57, 223, 0.18),
+    0 0 16px rgba(255, 255, 255, 0.2);
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.contact-links a {
+  min-height: 82px;
+  padding: 18px 20px;
+  border: 1px solid rgba(72, 64, 180, 0.52);
+  background:
+    linear-gradient(135deg, rgba(18, 12, 58, 0.9), rgba(14, 10, 49, 0.72));
+  box-shadow:
+    inset 0 0 18px rgba(0, 234, 255, 0.045),
+    0 0 16px rgba(255, 57, 223, 0.08);
+  clip-path: polygon(9px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 9px);
+}
+
+.contact-links a:hover {
+  border-color: rgba(0, 234, 255, 0.78);
+  box-shadow:
+    inset 0 0 18px rgba(0, 234, 255, 0.08),
+    0 0 18px rgba(0, 234, 255, 0.18);
+}
+
+.contact-links strong {
+  margin-bottom: 10px;
+  font-size: 0.98rem;
+  line-height: 1;
+}
+
+.contact-links small {
+  color: rgba(229, 222, 255, 0.72);
+  font-size: 0.82rem;
+  line-height: 1.25;
+}
+
+.contact-heart {
+  position: relative;
+  width: 132px;
+  height: 92px;
+  justify-self: end;
+  border: 1px solid rgba(255, 57, 223, 0.56);
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255, 57, 223, 0.16), transparent 56%),
+    rgba(255, 57, 223, 0.055);
+  box-shadow:
+    0 0 22px rgba(255, 57, 223, 0.2),
+    inset 0 0 22px rgba(255, 57, 223, 0.1);
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px);
+}
+
+.contact-heart::before {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  content: "";
+  background: #ff72f0;
+  box-shadow:
+    -21px 0 #ff72f0,
+    -14px 0 #ff72f0,
+    0 0 #ff72f0,
+    7px 0 #ff72f0,
+    21px 0 #ff72f0,
+    -28px 7px #ff72f0,
+    -7px 7px #ff72f0,
+    14px 7px #ff72f0,
+    28px 7px #ff72f0,
+    -28px 14px #ff72f0,
+    -14px 14px #ff72f0,
+    0 14px #ff72f0,
+    14px 14px #ff72f0,
+    28px 14px #ff72f0,
+    -21px 21px #ff72f0,
+    -7px 21px #ff72f0,
+    7px 21px #ff72f0,
+    21px 21px #ff72f0,
+    -14px 28px #ff72f0,
+    0 28px #ff72f0,
+    14px 28px #ff72f0,
+    -7px 35px #ff72f0,
+    7px 35px #ff72f0,
+    0 42px #ff72f0;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 0 8px rgba(255, 57, 223, 0.95));
+}
+
+@media (max-width: 1120px) {
+  .contact-cta.hud-frame {
+    grid-template-columns: 78px minmax(220px, 0.82fr) minmax(0, 1.18fr);
+  }
+
+  .contact-heart {
+    display: none;
+  }
+
+  .contact-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .contact-cta.hud-frame {
+    grid-template-columns: 1fr;
+    align-items: start;
+    min-height: 0;
+  }
+
+  .contact-token {
+    width: 76px;
+    height: 76px;
+  }
+
+  .contact-copy h2 {
+    max-width: none;
+  }
+
+  .contact-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 1000T QR modal. */
+body.modal-open {
+  overflow: hidden;
+}
+
+.qr-trigger {
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.video-trigger {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.qr-modal[hidden],
+.video-modal[hidden] {
+  display: none;
+}
+
+.qr-modal,
+.video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.qr-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background:
+    radial-gradient(circle at 50% 46%, rgba(255, 57, 223, 0.2), transparent 32rem),
+    rgba(4, 2, 18, 0.82);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+}
+
+.qr-panel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: min(420px, 100%);
+  justify-items: center;
+  padding: 34px 30px 28px;
+  border-color: rgba(255, 57, 223, 0.82);
+  background:
+    linear-gradient(135deg, rgba(9, 5, 31, 0.98), rgba(12, 8, 44, 0.92)),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 6px);
+  box-shadow:
+    0 0 0 1px rgba(0, 234, 255, 0.38),
+    0 0 34px rgba(255, 57, 223, 0.32),
+    inset 0 0 28px rgba(0, 234, 255, 0.12);
+}
+
+.video-panel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: min(920px, 100%);
+  justify-items: start;
+  padding: clamp(24px, 4vw, 34px);
+  border-color: rgba(255, 57, 223, 0.82);
+  background:
+    linear-gradient(135deg, rgba(9, 5, 31, 0.98), rgba(12, 8, 44, 0.92)),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 6px);
+  box-shadow:
+    0 0 0 1px rgba(0, 234, 255, 0.38),
+    0 0 34px rgba(255, 57, 223, 0.32),
+    inset 0 0 28px rgba(0, 234, 255, 0.12);
+}
+
+.qr-panel::before,
+.video-panel::before {
+  display: none;
+}
+
+.qr-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  color: #ffffff;
+  font: inherit;
+  font-size: 1.4rem;
+  font-weight: 1000;
+  border: 1px solid rgba(255, 57, 223, 0.76);
+  background: rgba(255, 57, 223, 0.1);
+  box-shadow: inset 0 0 12px rgba(255, 57, 223, 0.12);
+  cursor: pointer;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+.qr-panel h2,
+.video-panel h2 {
+  margin: 4px 0 18px;
+  color: #ffffff;
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  line-height: 1;
+  text-shadow:
+    2px 0 0 rgba(0, 234, 255, 0.36),
+    0 0 16px rgba(255, 255, 255, 0.32);
+}
+
+.qr-panel img {
+  width: min(280px, 78vw);
+  aspect-ratio: 1;
+  padding: 12px;
+  border: 1px solid rgba(0, 234, 255, 0.54);
+  background: #ffffff;
+  box-shadow:
+    0 0 22px rgba(0, 234, 255, 0.18),
+    0 0 28px rgba(255, 57, 223, 0.16);
+}
+
+.video-panel video {
+  width: 100%;
+  max-height: min(62vh, 620px);
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border: 1px solid rgba(0, 234, 255, 0.54);
+  background: #050313;
+  box-shadow:
+    0 0 22px rgba(0, 234, 255, 0.18),
+    0 0 28px rgba(255, 57, 223, 0.16);
+}
+
+.qr-panel p:last-child {
+  margin: 18px 0 0;
+  color: rgba(229, 222, 255, 0.82);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+@media (max-width: 430px) {
+  .qr-panel,
+  .video-panel {
+    padding: 30px 18px 24px;
   }
 }

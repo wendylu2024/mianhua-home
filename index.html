@@ -101,8 +101,8 @@
 
         <section class="section about-section" id="about">
           <div class="section-heading">
-            <span>01. PROFILE</span>
-            <h2>玩家档案</h2>
+            <span>ABOUT ME</span>
+            <h2>01. 关于我</h2>
           </div>
           <div class="profile-panel hud-frame">
             <span class="profile-hud-status" aria-hidden="true"></span>
@@ -141,8 +141,8 @@
 
         <section class="section projects-section" id="projects">
           <div class="section-heading">
-            <span>02. PROJECTS</span>
-            <h2>作品集</h2>
+            <span>CORE PROJECT</span>
+            <h2>02. 核心项目</h2>
           </div>
 
           <article class="featured-project hud-frame">
@@ -170,7 +170,7 @@
               </div>
               <div class="featured-actions">
                 <a class="button primary" href="#contact">查看项目详情</a>
-                <a class="button ghost" href="#contact">体验小程序</a>
+                <button class="button ghost qr-trigger" type="button" data-qr-open>体验小程序</button>
               </div>
             </div>
             <aside class="growth-card" aria-label="1000T 成长反馈卡">
@@ -194,8 +194,8 @@
           </article>
 
           <div class="subsection-heading">
-            <span>03. SELECTED WORKS</span>
-            <h3>精选作品</h3>
+            <span>PRACTICE AREAS</span>
+            <h3>03. 实践方向</h3>
           </div>
           <div class="selected-works">
             <article class="work-card">
@@ -213,14 +213,14 @@
             </article>
             <article class="work-card">
               <figure class="work-icon project-media">
-                <img src="/assets/images/project-video-poster.png" alt="短视频与视觉项目封面" />
+                <img src="/assets/images/project-video-poster.png" alt="ASMR 视频作品封面" />
               </figure>
               <div class="work-body">
-                <h4><span class="work-title-icon" aria-hidden="true">▤</span>短视频与视觉项目</h4>
-                <p>覆盖策划、剪辑和视觉包装，让内容表达更稳定、更有识别度。</p>
+                <h4><span class="work-title-icon" aria-hidden="true">▤</span>ASMR 视频作品</h4>
+                <p>用声音、画面节奏和氛围包装，完成一支可直接播放的个人视频作品。</p>
                 <div class="work-card-footer">
-                  <span class="work-tag">VIDEO & VISUAL</span>
-                  <a class="work-detail-link" href="#contact">查看详情 <span aria-hidden="true">→</span></a>
+                  <span class="work-tag">ASMR VIDEO</span>
+                  <button class="work-detail-link video-trigger" type="button" data-video-open>观看视频 <span aria-hidden="true">→</span></button>
                 </div>
               </div>
             </article>
@@ -242,8 +242,8 @@
 
         <section class="section" id="skills">
           <div class="section-heading">
-            <span>04. SKILLS DASHBOARD</span>
-            <h2>能力仪表盘</h2>
+            <span>SKILLS</span>
+            <h2>04. 能力结构</h2>
           </div>
           <div class="skills-dashboard hud-frame">
             <div class="skill-meters">
@@ -295,8 +295,8 @@
 
         <section class="section" id="experience">
           <div class="section-heading">
-            <span>05. EXPERIENCE</span>
-            <h2>经历补给线</h2>
+            <span>EXPERIENCE</span>
+            <h2>05. 经历轨迹</h2>
           </div>
           <div class="experience-line">
             <article>
@@ -318,8 +318,12 @@
         </section>
 
         <section class="section contact-section" id="contact">
+          <div class="section-heading">
+            <span>CONTACT</span>
+            <h2>06. 联系我</h2>
+          </div>
           <div class="contact-cta hud-frame">
-            <div class="contact-token" aria-hidden="true">✉</div>
+            <div class="contact-token" aria-hidden="true"></div>
             <div class="contact-copy">
               <p class="panel-kicker">06. CONTACT</p>
               <h2>如果你也在探索 AI、内容创作或个人产品，欢迎和我交流。</h2>
@@ -338,10 +342,11 @@
                 <small>棉花的内容日记</small>
               </a>
               <a href="#">
-                <strong>视频号</strong>
-                <small>棉花的创作实验室</small>
+                <strong>微信</strong>
+                <small>mianhua_creator</small>
               </a>
             </div>
+            <div class="contact-heart" aria-hidden="true"></div>
           </div>
         </section>
       </main>
@@ -351,6 +356,29 @@
         <strong>THANKS FOR PLAYING / 棉花</strong>
         <span>♥ ♥ ♥</span>
       </footer>
+
+      <div class="qr-modal" data-qr-modal hidden>
+        <button class="qr-backdrop" type="button" data-qr-close aria-label="关闭二维码"></button>
+        <div class="qr-panel hud-frame" role="dialog" aria-modal="true" aria-labelledby="qr-title">
+          <button class="qr-close" type="button" data-qr-close aria-label="关闭">×</button>
+          <p class="panel-kicker">SCAN TO PLAY</p>
+          <h2 id="qr-title">1000T 小程序</h2>
+          <img src="/assets/images/1000t-qrcode.png" alt="1000T 小程序二维码" />
+          <p>用微信扫码体验 1000T 小程序</p>
+        </div>
+      </div>
+
+      <div class="video-modal" data-video-modal hidden>
+        <button class="qr-backdrop" type="button" data-video-close aria-label="关闭视频"></button>
+        <div class="video-panel hud-frame" role="dialog" aria-modal="true" aria-labelledby="video-title">
+          <button class="qr-close" type="button" data-video-close aria-label="关闭">×</button>
+          <p class="panel-kicker">WATCH VIDEO</p>
+          <h2 id="video-title">ASMR 视频作品</h2>
+          <video controls playsinline preload="metadata" poster="/assets/images/project-video-poster.png">
+            <source src="/assets/videos/ASMR视频.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
     </div>
 
     <script>
@@ -367,6 +395,36 @@
           video.closest('.project-media')?.classList.add('is-missing')
         })
       })
+
+      const bindModal = (modalSelector, openSelector, closeSelector, focusSelector) => {
+        const modal = document.querySelector(modalSelector)
+        const openButton = document.querySelector(openSelector)
+        const closeButtons = document.querySelectorAll(closeSelector)
+        if (!modal || !openButton) return
+
+        const video = modal.querySelector('video')
+        const openModal = () => {
+          modal.hidden = false
+          document.body.classList.add('modal-open')
+          modal.querySelector(focusSelector)?.focus()
+        }
+
+        const closeModal = () => {
+          if (video) video.pause()
+          modal.hidden = true
+          document.body.classList.remove('modal-open')
+          openButton.focus()
+        }
+
+        openButton.addEventListener('click', openModal)
+        closeButtons.forEach((button) => button.addEventListener('click', closeModal))
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && !modal.hidden) closeModal()
+        })
+      }
+
+      bindModal('[data-qr-modal]', '[data-qr-open]', '[data-qr-close]', '.qr-close')
+      bindModal('[data-video-modal]', '[data-video-open]', '[data-video-close]', '.qr-close')
     </script>
   </body>
 </html>
